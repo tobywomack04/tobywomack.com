@@ -1,12 +1,12 @@
 {
-  "totalSessions": 18,
-  "averageSessionDuration": 1.041609888888889,
+  "totalSessions": 17,
+  "averageSessionDuration": 1.012634411764706,
   "pagesPerSession": 1,
   "deviceBreakdown": {
     "desktop": {
-      "sessions": 12,
-      "averageSessionDuration": 1.5624148333333334,
-      "pageViews": 12
+      "sessions": 11,
+      "averageSessionDuration": 1.5649804545454544,
+      "pageViews": 11
     },
     "mobile": {
       "sessions": 6,
